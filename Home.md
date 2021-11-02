@@ -6,7 +6,7 @@ The app is inspired by the <a href ="https://toogoodtogo.org/en/movement"> Too g
 The idea is to share food leftovers/excess amounts of products with short expiration dates with the community. Users will be able to put an offer at the specific location, specify the amount of money/goods they would expect for the item. The app will offer viewing available offers on the map. Users interested in the offers would be able to contact the advertisers via chat. 
 
 ## Features
-Application [features](#Features) will include the following:
+Application features will include the following:
 <ul>
   <li> User authentication (Email, Google, for consideration: Apple ID) </li>
   <li> Offer item search with filters </li>
@@ -16,7 +16,7 @@ Application [features](#Features) will include the following:
 </ul>
 
 ## Technologies
-[Technologies:](#Technologies)
+Technologies used in the project:
 <ul>
   <li> Swift </li>
   <li> CocoaPods </li>
